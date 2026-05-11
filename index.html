@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thaly Legal</title>
+  <meta name="description" content="Privacy Policy, Terms of Use, and Support for Thaly.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f5f5;
+      --card: #ffffff;
+      --ink: #050505;
+      --muted: #666666;
+      --border: #dedede;
+      --accent: #008fff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(34px, 8vw, 58px);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 18px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    nav {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .link-card {
+      display: block;
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--ink);
+      background: #fafafa;
+    }
+
+    .link-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Thaly</h1>
+      <p class="muted">Legal documents and support resources for the Thaly app.</p>
+      <nav aria-label="Legal pages">
+        <a class="link-card" href="privacy.html">
+          Privacy Policy
+          <span>How Thaly handles app data, iCloud sync, purchases, notifications, and support requests.</span>
+        </a>
+        <a class="link-card" href="terms.html">
+          Terms of Use
+          <span>The rules for using Thaly, including subscriptions and Apple-managed purchases.</span>
+        </a>
+        <a class="link-card" href="support.html">
+          Support
+          <span>Contact information and help for subscriptions, data, notifications, and iCloud sync.</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
